@@ -1,6 +1,8 @@
 # free-qr-code-generator
 A simple website to generate free, static QR codes. No sign-up, no subscription, and they don't expire.
 
+**Use it here: https://mariestolk.github.io/free-qr-code-generator/**
+
 ## Features
 
 - Any text or link, with live preview
